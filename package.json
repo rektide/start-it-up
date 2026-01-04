@@ -4,8 +4,16 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start-it-up": "node src/cli.ts"
 	},
+	"bin": {
+		"start-it-up": "./src/cli.ts"
+	},
+	"files": [
+		"src",
+		"plugin"
+	],
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rektide/start-it-up.git"
@@ -18,5 +26,11 @@
 		"url": "https://github.com/rektide/start-it-up/issues"
 	},
 	"homepage": "https://github.com/rektide/start-it-up#readme",
-	"module": "start-it-up.js"
+	"module": "start-it-up.js",
+	"dependencies": {
+		"gunshi": "^0.27.5"
+	},
+	"devDependencies": {
+		"tinyglobby": "^0.2.15"
+	}
 }
